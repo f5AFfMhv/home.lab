@@ -42,12 +42,12 @@ compose_files:
   - memos.yaml
   - nextcloud.yaml
   - homeassistant.yaml
-  - wealthfolio.yaml
   - linkding.yaml
   - collabora.yaml
   - mqtt.yaml
   - speedtest-tracker.yaml
   - maklefolio.yaml
+  - homelab.yaml
 
 # Service port map for external caddy network
 services:
@@ -111,6 +111,8 @@ services:
     port: 4243
   - name: maklefolio
     port: 5000
+  - name: homelab
+    port: 80
 
 cron_jobs:
   - name: Send ping to healthchecks server
