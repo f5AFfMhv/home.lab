@@ -48,6 +48,7 @@ compose_files:
   - speedtest-tracker.yaml
   - maklefolio.yaml
   - homelab.yaml
+  - 9gag-feed.yaml
 
 # Service port map for external caddy network
 services:
@@ -113,6 +114,8 @@ services:
     port: 5000
   - name: homelab
     port: 80
+  - name: 9gag-feed
+    port: 8080
 
 cron_jobs:
   - name: Send ping to healthchecks server
